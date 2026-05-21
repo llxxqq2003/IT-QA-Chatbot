@@ -1,0 +1,3 @@
+{"id":1,"name1":"决策树","name2":"熵","relation":"决策树的ID3算法通过熵来计算","difference":""}
+{"id":2,"name1":"logistic回归","name2":"k近邻算法","relation":"都能做分类问题","difference":"逻辑分类只能做线性分类，KNN可以做非线性分类"}
+{"id":3,"name1":"支持向量机","name2":"logistic回归","relation":"LR和SVM都可以处理分类问题，且一般都用于处理线性二分类问题（在改进的情况下可以处理多分类问题）","difference":"LR是参数模型，svm是非参数模型，linear和rbf则是针对数据线性可分和不可分的区别"}

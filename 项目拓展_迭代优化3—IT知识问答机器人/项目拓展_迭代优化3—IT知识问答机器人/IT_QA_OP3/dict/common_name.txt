@@ -1,0 +1,53 @@
+
+one hot encoding
+lr
+kmeans
+代价函数
+监督学习
+fn
+lda
+协方差
+多重共线性
+pr
+kernel
+classifier
+over-fitting
+hmm
+rf
+隐马尔科夫
+fp
+分类器
+k近邻
+逻辑回归
+correlation
+k-means
+over fitting
+variance
+假阳性
+random forest
+supervised learning
+entropy
+crf
+gd
+l1正则化
+dt
+bagging
+knn
+信息熵
+隐马尔科夫模型
+特征缩放
+unsupervised learning
+nb
+xgboost
+隐马尔可夫
+feature selection
+假阴性
+svm
+clustering
+cov
+cv
+em
+one-hot encoding
+bias
+ols
+l2正则化

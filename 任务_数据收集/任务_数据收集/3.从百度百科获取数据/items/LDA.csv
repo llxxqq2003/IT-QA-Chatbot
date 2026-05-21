@@ -1,0 +1,1 @@
+{'中文名': '隐含狄利克雷分布', '外文名': 'LatentDirichletAllocation,LDA', '类型': '机器学习算法，', '提出者': 'DavidM.Blei，AndrewNg，', '提出时间': '2003年', '学科': '统计学，人工智能', '应用': '自然语言处理', '原理': '隐含狄利克雷分布（Latent Dirichlet Allocation，LDA），是一种主题模型（topic model），它可以将文档集中每篇文档的主题按照概率分布的形式给出。'}

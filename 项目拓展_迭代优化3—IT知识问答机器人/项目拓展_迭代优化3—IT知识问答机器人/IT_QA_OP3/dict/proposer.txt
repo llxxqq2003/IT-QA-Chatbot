@@ -1,0 +1,23 @@
+lafferty
+fisher
+马里·勒让德
+stiefle
+leo breiman
+a.y. chervonenkis
+donald rubin
+t chen
+v.n. vapnik
+vapnik
+赫尔曼·闵可夫斯基
+schapire
+c. cortes
+h tong
+hestenes
+nan laird
+克劳修斯
+w. c. davidon
+adele cutler
+james macqueen
+arthur dempster
+seymour geisser
+m benesty
